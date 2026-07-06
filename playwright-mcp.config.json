@@ -1,0 +1,20 @@
+{
+  "name": "solridge-playwright-mcp",
+  "description": "Playwright MCP configuration for Solridge QA authoring",
+  "projects": [
+    {
+      "id": "customer-portal",
+      "baseUrlEnv": "CUSTOMER_PORTAL_BASE_URL",
+      "testDir": "tests/customer-portal"
+    },
+    {
+      "id": "partner-portal",
+      "baseUrlEnv": "PARTNER_PORTAL_BASE_URL",
+      "testDir": "tests/partner-portal"
+    }
+  ],
+  "conventions": {
+    "bugRegressionPrefix": "BUG-",
+    "oneTestPerFixedBug": true
+  }
+}
